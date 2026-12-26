@@ -43,8 +43,8 @@ You both need the game, **the same version**, on two PCs on the same home networ
 
 **Player 2 joins:**
 1. Start the game and click **LOCAL GAMES** on the first screen.
-2. Click **JOIN** next to the world, then **NEW CHARACTER**.
-3. Is the world not in the list? Type the address that player 1 sees in the Esc menu.
+2. Click the world in the list, then **NEW CHARACTER**.
+3. Is the world not in the list? Type the address that player 1 sees in the Esc menu and click **JOIN**.
 
 **The first time, Windows Firewall asks a question on the PC that opens the world.** Tick **Private networks** and click **Allow**. The question can hide behind the game, so press Alt+Tab if you don't see it. Use the PC where you have an administrator account to open the world.
 
